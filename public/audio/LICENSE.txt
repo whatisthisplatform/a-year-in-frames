@@ -1,0 +1,95 @@
+AUDIO SOURCES AND LICENSE RECORD
+A Year in Frames — private classroom presentation
+Downloaded: 2026-12-24
+
+All audio is hosted locally in public/audio/. The presentation does not stream audio
+from a remote service at runtime. Playback begins only after a user gesture.
+
+======================================================================
+BACKGROUND MUSIC — public/audio/background.mp3
+======================================================================
+Track: Staring at the Night Sky
+Artist: Alejandro Magaña (A. M.)
+Source library: Mixkit Free Stock Music
+Asset page: https://mixkit.co/free-stock-music/staring-at-the-night-sky
+Direct download: https://assets.mixkit.co/music/168/168.mp3
+Duration listed by the library: 2:22
+Applicable license: Mixkit Stock Music Free License
+License text: https://mixkit.co/license/modal/musicFree/
+Download date: 2026-12-24
+
+License verification performed:
+- The official Mixkit Stock Music Free License page was opened and read.
+- It explicitly lists "Educational Purposes" as allowed.
+- It permits free commercial and non-commercial use, downloading, copying,
+  modification, distribution and public performance on web/social platforms,
+  podcasts and advertisements, subject to its terms and restrictions.
+
+Attribution:
+- The license text does not state an attribution requirement. Source and artist
+  are recorded here and in the presentation credits for transparency.
+
+Restrictions recorded from the license:
+- Not allowed in CDs/DVDs, video games, or TV/radio broadcasts.
+- Do not remix the track into a music-only track, claim it as your own, or
+  register it with a rights-management service.
+- Additional limits are described in Mixkit's User Terms.
+
+Deck usage:
+- One coherent instrumental track, looping at a low default volume (0.2).
+- Starts only from Start Presentation or an explicit audio-control gesture.
+- 2.5-second fade-in; 5-second fade-out on the closing slide.
+
+======================================================================
+TRANSITION SFX 1 — public/audio/film-advance.mp3
+======================================================================
+Track: Explainer video foley projector hybrid film antique fade pitch bend
+Artist: Mixkit contributor (not individually identified on the library page)
+Source library: Mixkit Free Sound Effects
+Asset category page: https://mixkit.co/free-sound-effects/movie-projector/
+Direct download: https://assets.mixkit.co/active_storage/sfx/3012/3012-preview.mp3
+Applicable license: Mixkit Sound Effects Free License
+License text: https://mixkit.co/license/modal/sfxFree/
+Download date: 2026-12-24
+
+Deck usage:
+- Very quiet film-advance texture only when entering film chapters 1–5.
+- Shared volume control; default effective level is 0.09 before any room tuning.
+- No sound is added to every slide.
+
+======================================================================
+TRANSITION SFX 2 — public/audio/chapter-swell.mp3
+======================================================================
+Track: Cinematic whoosh fast transition
+Artist: Mixkit contributor (not individually identified on the library page)
+Source library: Mixkit Free Sound Effects
+Asset page: https://mixkit.co/free-sound-effects/cinematic-whoosh-fast-transition
+Direct download: https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3
+Applicable license: Mixkit Sound Effects Free License
+License text: https://mixkit.co/license/modal/sfxFree/
+Download date: 2026-12-24
+
+Deck usage:
+- Restrained closing-slide cue only; default effective level is 0.13.
+
+======================================================================
+SFX LICENSE VERIFICATION AND RESTRICTIONS
+======================================================================
+The official Mixkit Sound Effects Free License page was opened and read. It
+explicitly allows educational purposes, commercial/non-commercial projects,
+filmmaking and presentations, and public performance on web/social platforms.
+
+Attribution:
+- The license text does not state an attribution requirement; sources are
+  recorded here for transparency.
+
+Restrictions recorded from the license:
+- Use the items only as part of a larger End Product, not as standalone stock.
+- Do not redistribute an item on its own, as stock, in a tool or template, or
+  with source files.
+- Do not claim an item as your own or register it with a rights-management
+  service.
+- Additional limits are described in Mixkit's User Terms.
+
+Do not publish or redistribute these three audio files as a standalone audio
+collection. They are included solely as part of this classroom presentation.
